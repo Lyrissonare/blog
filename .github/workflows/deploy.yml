@@ -49,6 +49,8 @@ jobs:
           cp -R blog/content engine/content
           node engine/build.mjs
           mkdir -p site
+          # window.html is the Windows reading mode entry; publish it with index.html
+          # or the mode 404s on Pages.
           cp engine/index.html engine/window.html engine/LICENSE engine/.nojekyll site/
           cp -R engine/css engine/js engine/vendor engine/content engine/assets site/
 
